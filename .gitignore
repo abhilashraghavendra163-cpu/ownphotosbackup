@@ -1,0 +1,13 @@
+# Exclude local database containing passwords
+users.json
+
+# Exclude local uploaded media directories
+uploads/
+
+# Exclude python cache
+__pycache__/
+*.pyc
+
+# Exclude system files
+.DS_Store
+Thumbs.db
